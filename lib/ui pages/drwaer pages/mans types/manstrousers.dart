@@ -24,7 +24,7 @@ class Manstrousers extends StatelessWidget {
         {
              return GestureDetector(
               onTap: () {
-                Navigator.push(context, MaterialPageRoute(builder: (context)=>Mensdetailpage(index: index,)));
+                Navigator.push(context, MaterialPageRoute(builder: (context)=>Mensdetailpage(product: mendata[index],)));
               },
                child: Container(
                 width: 125,

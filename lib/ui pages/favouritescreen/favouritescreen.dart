@@ -1,5 +1,6 @@
 import 'package:fashion_store/ui%20pages/drwaer%20pages/mensdetailpage.dart';
 import 'package:fashion_store/ui%20pages/drwaer%20pages/mensprovider.dart';
+import 'package:fashion_store/ui%20pages/favouriteprovider.dart';
 import 'package:flutter/material.dart';
 import 'package:provider/provider.dart';
 
@@ -8,7 +9,7 @@ class Favouritescreen extends StatelessWidget {
 
   @override
   Widget build(BuildContext context) {
-    final favdata = Provider.of<Mensprovider>(context).favouritess;
+    final favdata = Provider.of<Favouriteprovider>(context).favouritess;
     return Scaffold(
       appBar: AppBar(
         title: Text('favourite'),
@@ -24,7 +25,7 @@ class Favouritescreen extends StatelessWidget {
         {
              return GestureDetector(
               onTap: () {
-                Navigator.push(context, MaterialPageRoute(builder: (context)=>Mensdetailpage(index: index,)));
+                Navigator.push(context, MaterialPageRoute(builder: (context)=>Mensdetailpage(product: favdata[index],)));
               },
                child: Container(
                 width: 125,
