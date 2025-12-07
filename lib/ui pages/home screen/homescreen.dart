@@ -13,7 +13,7 @@ class Homescreen extends StatelessWidget {
         'img':'assets/images/newss.png'
       },
       {
-        'img':'assets/images/newss.png'
+        'img':'assets/images/dress.png'
       },
       {
         'img':'assets/images/newss.png'
@@ -24,7 +24,7 @@ class Homescreen extends StatelessWidget {
         'img':'assets/images/sale.png'
       },
       {
-        'img':'assets/images/sale.png'
+        'img':'assets/images/features.png'
       },
       {
         'img':'assets/images/sale.png'

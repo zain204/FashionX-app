@@ -1,6 +1,8 @@
 import 'package:fashion_store/ui%20pages/drwaer%20pages/mans%20types/mansshirts.dart';
 import 'package:fashion_store/ui%20pages/drwaer%20pages/mans%20types/mansshoes.dart';
+import 'package:fashion_store/ui%20pages/drwaer%20pages/mans%20types/manssweatshirts.dart';
 import 'package:fashion_store/ui%20pages/drwaer%20pages/mans%20types/manstrousers.dart';
+import 'package:fashion_store/ui%20pages/drwaer%20pages/mans%20types/manswatches.dart';
 import 'package:flutter/material.dart';
 
 class Menscollection extends StatelessWidget {
@@ -31,7 +33,7 @@ class Menscollection extends StatelessWidget {
                       child: Image.asset("assets/images/trousers.jpg",fit: BoxFit.cover,)),
                     Padding(
                       padding: const EdgeInsets.only(left: 20),
-                      child: Text("trousers",style: TextStyle(fontSize: 35,fontWeight: FontWeight.w500),),
+                      child: Text("jeans",style: TextStyle(fontSize: 35,fontWeight: FontWeight.w500),),
                     )
                   ],
                 ),
@@ -40,19 +42,24 @@ class Menscollection extends StatelessWidget {
           ),
           Padding(
             padding: const EdgeInsets.only(top: 20),
-            child: Card(
-              child: Column(
-                crossAxisAlignment: CrossAxisAlignment.start,
-                children: [
-                  Container(
-                    height: 200,
-                    width: double.infinity,
-                    child: Image.asset("assets/images/trousers.jpg",fit: BoxFit.cover,)),
-                  Padding(
-                    padding: const EdgeInsets.only(left: 20),
-                    child: Text("jeans",style: TextStyle(fontSize: 35,fontWeight: FontWeight.w500),),
-                  )
-                ],
+            child: GestureDetector(
+              onTap: () {
+                Navigator.push(context, MaterialPageRoute(builder: (context)=>Manstrousers()));
+              },
+              child: Card(
+                child: Column(
+                  crossAxisAlignment: CrossAxisAlignment.start,
+                  children: [
+                    Container(
+                      height: 200,
+                      width: double.infinity,
+                      child: Image.asset("assets/images/trousers.jpg",fit: BoxFit.cover,)),
+                    Padding(
+                      padding: const EdgeInsets.only(left: 20),
+                      child: Text("trouser",style: TextStyle(fontSize: 35,fontWeight: FontWeight.w500),),
+                    )
+                  ],
+                ),
               ),
             ),
           ),
@@ -81,37 +88,47 @@ class Menscollection extends StatelessWidget {
           ),
           Padding(
             padding: const EdgeInsets.only(top: 20),
-            child: Card(
-              child: Column(
-                crossAxisAlignment: CrossAxisAlignment.start,
-                children: [
-                  Container(
-                    height: 200,
-                    width: double.infinity,
-                    child: Image.asset("assets/images/trousers.jpg",fit: BoxFit.cover,)),
-                  Padding(
-                    padding: const EdgeInsets.only(left: 20.0),
-                    child: Text("sweat shirts",style: TextStyle(fontSize: 35,fontWeight: FontWeight.w500),),
-                  )
-                ],
+            child: GestureDetector(
+              onTap: () {
+                Navigator.push(context, MaterialPageRoute(builder: (context)=>Manssweatshirts()));
+              },
+              child: Card(
+                child: Column(
+                  crossAxisAlignment: CrossAxisAlignment.start,
+                  children: [
+                    Container(
+                      height: 200,
+                      width: double.infinity,
+                      child: Image.asset("assets/images/trousers.jpg",fit: BoxFit.cover,)),
+                    Padding(
+                      padding: const EdgeInsets.only(left: 20.0),
+                      child: Text("sweat shirts",style: TextStyle(fontSize: 35,fontWeight: FontWeight.w500),),
+                    )
+                  ],
+                ),
               ),
             ),
           ),
           Padding(
             padding: const EdgeInsets.only(top: 20),
-            child: Card(
-              child: Column(
-                crossAxisAlignment: CrossAxisAlignment.start,
-                children: [
-                  Container(
-                    height: 200,
-                    width: double.infinity,
-                    child: Image.asset("assets/images/trousers.jpg",fit: BoxFit.cover,)),
-                  Padding(
-                    padding: const EdgeInsets.only(left: 20),
-                    child: Text("watches",style: TextStyle(fontSize: 35,fontWeight: FontWeight.w500),),
-                  )
-                ],
+            child: GestureDetector(
+              onTap: () {
+                Navigator.push(context, MaterialPageRoute(builder: (context)=>Manswatches()));
+              },
+              child: Card(
+                child: Column(
+                  crossAxisAlignment: CrossAxisAlignment.start,
+                  children: [
+                    Container(
+                      height: 200,
+                      width: double.infinity,
+                      child: Image.asset("assets/images/trousers.jpg",fit: BoxFit.cover,)),
+                    Padding(
+                      padding: const EdgeInsets.only(left: 20),
+                      child: Text("watches",style: TextStyle(fontSize: 35,fontWeight: FontWeight.w500),),
+                    )
+                  ],
+                ),
               ),
             ),
           ),
@@ -128,7 +145,7 @@ class Menscollection extends StatelessWidget {
                     Container(
                       height: 200,
                       width: double.infinity,
-                      child: Image.asset("assets/images/trousers.jpg",fit: BoxFit.cover,)),
+                      child: Image.asset("assets/images/shoess.jpg",fit: BoxFit.cover,)),
                     Padding(
                       padding: const EdgeInsets.only(left: 20.0),
                       child: Text("shoes",style: TextStyle(fontSize: 35,fontWeight: FontWeight.w500),),

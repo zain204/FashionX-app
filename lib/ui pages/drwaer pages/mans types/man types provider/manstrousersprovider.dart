@@ -1,7 +1,7 @@
 import 'package:flutter/material.dart';
 
 class Manstrousersprovider extends ChangeNotifier {
-  List<Map<String,dynamic>> mdata = [
+  List<Map<String,dynamic>> mtrousers = [
     {
      'image' : 'assets/images/trouser1.webp',
      'text' : 'grey jeans',
@@ -59,4 +59,7 @@ class Manstrousersprovider extends ChangeNotifier {
    },
    
   ];
+
+   List<Map<String,dynamic>> get products => mtrousers;
+
 }

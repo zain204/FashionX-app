@@ -1,4 +1,6 @@
+import 'package:fashion_store/ui%20pages/bottom%20nav%20bar/bottomnavbar.dart';
 import 'package:fashion_store/ui%20pages/signin%20screen/signin.dart';
+import 'package:firebase_auth/firebase_auth.dart';
 import 'package:flutter/material.dart';
 
 class Signup extends StatelessWidget {
@@ -6,6 +8,31 @@ class Signup extends StatelessWidget {
 
   @override
   Widget build(BuildContext context) {
+    var namecontroller = TextEditingController();
+    var emailcontroller = TextEditingController();
+    var passwordcontroller = TextEditingController();
+    registeruser() async {
+  try {
+    final credential = await FirebaseAuth.instance.createUserWithEmailAndPassword(
+      email: emailcontroller.text.trim(),
+      password: passwordcontroller.text.trim(),
+    );
+
+    
+    await credential.user!.updateDisplayName(namecontroller.text.trim());
+
+    Navigator.pushReplacement(
+      context,
+      MaterialPageRoute(builder: (context) => Bottomnav()),
+    );
+
+  } on FirebaseAuthException catch (e) {
+    ScaffoldMessenger.of(context)
+        .showSnackBar(SnackBar(content: Text(e.message.toString())));
+  }
+}
+
+    
     return Scaffold(
       resizeToAvoidBottomInset: false,
       body: Column(
@@ -26,6 +53,7 @@ class Signup extends StatelessWidget {
                 height: 50,
                 width: 300,
                 child: TextField(
+                  controller: namecontroller,
                   decoration: InputDecoration(
                     prefixIcon:Icon(Icons.person) ,
                     hintText: "name",
@@ -37,6 +65,7 @@ class Signup extends StatelessWidget {
                 height: 50,
                 width: 300,
                 child: TextField(
+                  controller:emailcontroller ,
                   decoration: InputDecoration(
                     prefixIcon: Icon(Icons.email),
                     hintText: "Email",
@@ -48,6 +77,7 @@ class Signup extends StatelessWidget {
                 width: 300,
                 height: 50,
                 child: TextField(
+                  controller: passwordcontroller,
                   decoration: InputDecoration(
                     prefixIcon: Icon(Icons.lock),
                     hintText: "password",
@@ -55,7 +85,9 @@ class Signup extends StatelessWidget {
                       borderRadius: BorderRadius.circular(20))),),
               ),
                      SizedBox(height: 10,),
-                    ElevatedButton(onPressed: (){}, child: Text("Sign up")),
+                    ElevatedButton(onPressed: (){
+                      registeruser();
+                    }, child: Text("Sign up")),
                      SizedBox(height: 5,),
                     Row(
                       mainAxisAlignment: MainAxisAlignment.center,

@@ -1,7 +1,7 @@
 import 'package:flutter/material.dart';
 
 class Manwatcesprovider extends ChangeNotifier {
-  List<Map<String,dynamic>> mdata = [
+  List<Map<String,dynamic>> mwatches = [
     {
      'image' : 'assets/images/manswatches/mwatch1.jpg',
      'text' : 'grey jeans',

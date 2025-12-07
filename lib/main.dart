@@ -1,3 +1,5 @@
+import 'package:fashion_store/firebase_options.dart';
+import 'package:fashion_store/splash%20screen/splashscreen.dart';
 import 'package:fashion_store/ui%20pages/drwaer%20pages/mans%20types/man%20types%20provider/manshirtsprovider.dart';
 import 'package:fashion_store/ui%20pages/drwaer%20pages/mans%20types/man%20types%20provider/manshoesprovider.dart';
 import 'package:fashion_store/ui%20pages/drwaer%20pages/mans%20types/man%20types%20provider/manstrousersprovider.dart';
@@ -7,10 +9,13 @@ import 'package:fashion_store/ui%20pages/drwaer%20pages/mans%20types/man%20types
 import 'package:fashion_store/ui%20pages/drwaer%20pages/mensprovider.dart';
 import 'package:fashion_store/ui%20pages/favouriteprovider.dart';
 import 'package:fashion_store/ui%20pages/onboardingscreen.dart';
+import 'package:firebase_core/firebase_core.dart';
 import 'package:flutter/material.dart';
 import 'package:provider/provider.dart';
 
-void main() {
+void main() async {
+  WidgetsFlutterBinding.ensureInitialized();
+await Firebase.initializeApp(options: DefaultFirebaseOptions.currentPlatform);
   runApp(MultiProvider(providers: [
      ChangeNotifierProvider(create: (_)=>Mensprovider()),
      ChangeNotifierProvider(create: (_)=>Favouriteprovider()),
@@ -30,7 +35,7 @@ class MyApp extends StatelessWidget {
   @override
   Widget build(BuildContext context) {
     return MaterialApp(
-      home: Onboardingscreen(),
+      home: Splashscreen(),
     );
   }
 }

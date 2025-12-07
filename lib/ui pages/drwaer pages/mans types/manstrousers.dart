@@ -11,7 +11,7 @@ class Manstrousers extends StatelessWidget {
     final mendata = Provider.of<Mensprovider>(context).mdata;
     return Scaffold(
       appBar: AppBar(
-        title: Text('Mens collection'),
+        title: Text('Mens trousers'),
       ),
       body: GridView.builder(
         gridDelegate: SliverGridDelegateWithFixedCrossAxisCount(

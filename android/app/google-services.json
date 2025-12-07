@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "303346732608",
+    "project_id": "fashionx-7910a",
+    "storage_bucket": "fashionx-7910a.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:303346732608:android:246ae0977a27c39a49d9a5",
+        "android_client_info": {
+          "package_name": "com.example.fashion_store"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAjH3iL8w3Cu7ZCy4b_8iF-7YjZ-nThPaE"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
